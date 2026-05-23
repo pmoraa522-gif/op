@@ -1,0 +1,53 @@
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:#111827;
+    color:#E5E7EB;
+}
+
+.app-container{
+    display:flex;
+    height:100vh;
+}
+
+.sidebar{
+    width:260px;
+    background:#1F2937;
+    border-right:1px solid #374151;
+    padding:20px;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:30px;
+}
+
+.tab-btn{
+    width:100%;
+    padding:14px;
+    margin-bottom:10px;
+    border:none;
+    border-radius:12px;
+    background:#111827;
+    color:#E5E7EB;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.tab-btn:hover{
+    background:#2563EB;
+}
+
+.main-content{
+    flex:1;
+    padding:20px;
+    overflow:auto;
+}
+
+.topbar{
+    background:#1F2937;
+    padding:16px;
+    border-radius:16px;
+    margin-bottom:20px;
+}
